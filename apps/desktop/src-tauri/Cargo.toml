@@ -21,7 +21,7 @@ flate2 = "1"
 regex = "1"
 scraper = "0.23"
 tauri-plugin-dialog = "2.7.1"
-rusqlite = { version = "0.32", features = ["bundled"] }
+rusqlite = { version = "0.40", features = ["bundled"] }
 keyring = "3"
 reqwest = { version = "0.13.4", features = ["blocking", "form", "json"] }
 url = "2"
